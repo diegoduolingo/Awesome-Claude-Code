@@ -18,6 +18,8 @@ Si el guion no tiene puntos numerados, usa `paso` sin número solo para la idea 
 
 ## Composición
 - La cara va a un lado y el subtítulo en el espacio libre del otro, a la altura de la barbilla.
+- Si la persona queda centrada (grabación de pie, como las de Diego), funciona este montaje: `encuadre` de escala 1.2 e `y` 100; tarjeta en `arriba-der` y subtítulo debajo en `[590, 700, 420]` cuando la cara está a la izquierda, y el espejo (`arriba-izq` y `[60, 700, 420]`) cuando está a la derecha. Ajusta `x` en cada escena.
+- Si el subtítulo de dos líneas roza la cabeza, baja la altura de la tarjeta a 470 y sube el subtítulo a y=600.
 - Tarjeta principal arriba, en la pared libre. La segunda y la tercera a la altura del pecho y las piernas, en diagonal y solapándose un poco.
 - **Nunca se tapa la cara.** Las manos y el torso sí se pueden tapar.
 - Tarjetas rectangulares: sin bordes, sin esquinas redondeadas, sin inclinar, con sombra suave.

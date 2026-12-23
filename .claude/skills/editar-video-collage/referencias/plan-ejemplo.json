@@ -1,18 +1,579 @@
-{"video":"v4.mp4","palabras":"palabras.json","escenas":[
-{"tipo":"hablando","inicio":0,"fin":3.82,"encuadre":{"escala":1.4,"x":220},"subtitulo":{"caja":[640,1000,410]},"tarjetas":[{"imagen":"img/436575.jpg","caja":[130,200,560,680]},{"imagen":"img/435809.jpg","caja":[610,1500,420,360],"entra":2.0}]},
-{"tipo":"hablando","inicio":3.82,"fin":4.63,"encuadre":{"escala":1.4,"x":150},"subtitulo":{"caja":[600,760,420]}},
-{"tipo":"hablando","inicio":4.63,"fin":5.52,"encuadre":{"escala":1.4,"x":300},"subtitulo":{"caja":[640,760,400]},"tarjetas":[{"imagen":"img/435991.jpg","caja":[60,150,430,560]}]},
-{"tipo":"mosaico","inicio":5.52,"fin":10.75,"tarjetas":[{"imagen":"img/437881.jpg","pos":"m1"},{"imagen":"img/11145.jpg","pos":"m2","entra":6.96},{"imagen":"img/11417.jpg","pos":"m3","entra":7.55},{"imagen":"img/435882.jpg","pos":"m4","entra":8.3},{"imagen":"img/11050.jpg","pos":"m5","entra":9.85}]},
-{"tipo":"placa","inicio":10.75,"fin":14.86,"tarjetas":[{"imagen":"img/10481.jpg","pos":"placa-izq"},{"imagen":"img/336228.jpg","pos":"placa-der","entra":12.75}]},
-{"tipo":"hablando","inicio":14.86,"fin":15.92,"encuadre":{"escala":1.4,"x":309},"subtitulo":{"caja":[640,760,400]},"tarjetas":[{"imagen":"img/436528.jpg","caja":[60,150,480,560],"entra":15.2}]},
-{"tipo":"hablando","inicio":15.92,"fin":17.44,"encuadre":{"escala":1.4,"x":215},"subtitulo":{"caja":[620,1000,420]},"tarjetas":[{"imagen":"img/436535.jpg","caja":[0,200,1080,600]}]},
-{"tipo":"hablando","inicio":17.44,"fin":19.92,"encuadre":{"escala":1.4,"x":309},"subtitulo":{"caja":[660,860,400]},"tarjetas":[{"imagen":"img/436121.jpg","caja":[0,200,920,600]},{"imagen":"img/438815.jpg","caja":[640,1550,400,330],"entra":18.16}]},
-{"tipo":"hablando","inicio":19.92,"fin":20.45,"encuadre":{"escala":1.4,"x":300},"subtitulo":{"caja":[640,760,400]}},
-{"tipo":"paso","inicio":20.45,"fin":22.0,"titulo":"Confiar en Dios","imagen":"img/438417.jpg","foco":"25% 50%","titulo_entra":20.95},
-{"tipo":"placa","inicio":22.0,"fin":24.62,"subtitulo":{"caja":[180,480,720]},"tarjetas":[{"imagen":"img/11122.jpg","pos":"placa-centro"}]},
-{"tipo":"hablando","inicio":24.62,"fin":25.52,"encuadre":{"escala":1.4,"x":220},"subtitulo":{"caja":[620,1130,420]},"tarjetas":[{"imagen":"img/435868.jpg","caja":[560,300,460,560],"entra":25.0}]},
-{"tipo":"placa","inicio":25.52,"fin":28.98,"tarjetas":[{"imagen":"img/436532.jpg","pos":"placa-izq"},{"imagen":"img/10497.jpg","pos":"placa-der","entra":27.2,"foco":"90% 50%"}]},
-{"tipo":"hablando","inicio":28.98,"fin":31.36,"encuadre":{"escala":1.4,"x":300},"subtitulo":{"caja":[640,920,420]},"tarjetas":[{"imagen":"img/45434.jpg","caja":[0,180,1080,720]},{"imagen":"img/436105.jpg","caja":[640,1560,400,320],"entra":30.45}]},
-{"tipo":"placa","inicio":31.36,"fin":32.6,"subtitulo":{"caja":[180,480,720]},"tarjetas":[{"imagen":"img/436839.jpg","pos":"placa-centro"}]},
-{"tipo":"paso","inicio":32.6,"fin":34.6,"titulo":"Se acaba el año, pero tu historia sigue","imagen":"img/437853.jpg"}
-]}
+{
+ "video": "video.mp4",
+ "palabras": "palabras.json",
+ "escenas": [
+  {
+   "tipo": "hablando",
+   "inicio": 0,
+   "fin": 3.64,
+   "encuadre": {
+    "escala": 1.2,
+    "x": 180,
+    "y": 100
+   },
+   "subtitulo": {
+    "caja": [
+     590,
+     700,
+     420
+    ]
+   },
+   "tarjetas": [
+    {
+     "imagen": "img/436575.jpg",
+     "caja": [
+      580,
+      130,
+      420,
+      550
+     ]
+    },
+    {
+     "imagen": "img/437329.jpg",
+     "caja": [
+      60,
+      1450,
+      440,
+      360
+     ],
+     "entra": 2.4
+    }
+   ]
+  },
+  {
+   "tipo": "hablando",
+   "inicio": 3.64,
+   "fin": 4.63,
+   "encuadre": {
+    "escala": 1.2,
+    "x": 80,
+    "y": 100
+   },
+   "subtitulo": {
+    "caja": [
+     590,
+     560,
+     420
+    ]
+   },
+   "tarjetas": []
+  },
+  {
+   "tipo": "hablando",
+   "inicio": 4.63,
+   "fin": 6.76,
+   "encuadre": {
+    "escala": 1.2,
+    "x": 0,
+    "y": 100
+   },
+   "subtitulo": {
+    "caja": [
+     60,
+     700,
+     420
+    ]
+   },
+   "tarjetas": [
+    {
+     "imagen": "img/435991.jpg",
+     "caja": [
+      60,
+      130,
+      420,
+      550
+     ]
+    },
+    {
+     "imagen": "img/437881.jpg",
+     "caja": [
+      60,
+      1430,
+      400,
+      420
+     ],
+     "entra": 5.84
+    }
+   ]
+  },
+  {
+   "tipo": "mosaico",
+   "inicio": 6.76,
+   "fin": 10.75,
+   "tarjetas": [
+    {
+     "imagen": "img/11145.jpg",
+     "pos": "m1"
+    },
+    {
+     "imagen": "img/11417.jpg",
+     "pos": "m2",
+     "entra": 7.44
+    },
+    {
+     "imagen": "img/435882.jpg",
+     "pos": "m3",
+     "entra": 8.32
+    },
+    {
+     "imagen": "img/11050.jpg",
+     "pos": "m5",
+     "entra": 9.85
+    }
+   ]
+  },
+  {
+   "tipo": "hablando",
+   "inicio": 10.75,
+   "fin": 13.26,
+   "encuadre": {
+    "escala": 1.2,
+    "x": 0,
+    "y": 100
+   },
+   "subtitulo": {
+    "caja": [
+     590,
+     700,
+     420
+    ]
+   },
+   "tarjetas": [
+    {
+     "imagen": "img/435809.jpg",
+     "caja": [
+      580,
+      130,
+      420,
+      550
+     ]
+    },
+    {
+     "imagen": "img/436839.jpg",
+     "caja": [
+      600,
+      1450,
+      400,
+      400
+     ],
+     "entra": 12.8
+    }
+   ]
+  },
+  {
+   "tipo": "placa",
+   "inicio": 13.26,
+   "fin": 14.6,
+   "subtitulo": {
+    "caja": [
+     180,
+     480,
+     720
+    ]
+   },
+   "tarjetas": [
+    {
+     "imagen": "img/336228.jpg",
+     "pos": "placa-centro"
+    }
+   ]
+  },
+  {
+   "tipo": "hablando",
+   "inicio": 14.6,
+   "fin": 15.75,
+   "encuadre": {
+    "escala": 1.2,
+    "x": 60,
+    "y": 100
+   },
+   "subtitulo": {
+    "caja": [
+     60,
+     700,
+     420
+    ]
+   },
+   "tarjetas": [
+    {
+     "imagen": "img/436528.jpg",
+     "caja": [
+      60,
+      130,
+      420,
+      550
+     ],
+     "entra": 15.44
+    }
+   ]
+  },
+  {
+   "tipo": "hablando",
+   "inicio": 15.75,
+   "fin": 17.44,
+   "encuadre": {
+    "escala": 1.2,
+    "x": 120,
+    "y": 100
+   },
+   "subtitulo": {
+    "caja": [
+     590,
+     700,
+     420
+    ]
+   },
+   "tarjetas": [
+    {
+     "imagen": "img/436535.jpg",
+     "caja": [
+      580,
+      130,
+      420,
+      550
+     ]
+    },
+    {
+     "imagen": "img/436947.jpg",
+     "caja": [
+      600,
+      1470,
+      420,
+      360
+     ],
+     "entra": 16.88
+    }
+   ]
+  },
+  {
+   "tipo": "hablando",
+   "inicio": 17.44,
+   "fin": 19.72,
+   "encuadre": {
+    "escala": 1.2,
+    "x": 0,
+    "y": 100
+   },
+   "subtitulo": {
+    "caja": [
+     60,
+     700,
+     420
+    ]
+   },
+   "tarjetas": [
+    {
+     "imagen": "img/438815.jpg",
+     "caja": [
+      60,
+      130,
+      420,
+      550
+     ]
+    },
+    {
+     "imagen": "img/436121.jpg",
+     "caja": [
+      640,
+      1480,
+      400,
+      350
+     ],
+     "entra": 18.96
+    }
+   ]
+  },
+  {
+   "tipo": "hablando",
+   "inicio": 19.72,
+   "fin": 20.9,
+   "encuadre": {
+    "escala": 1.2,
+    "x": 100,
+    "y": 100
+   },
+   "subtitulo": {
+    "caja": [
+     590,
+     600,
+     420
+    ]
+   },
+   "tarjetas": [
+    {
+     "imagen": "img/435844.jpg",
+     "caja": [
+      580,
+      110,
+      420,
+      470
+     ],
+     "entra": 20.3
+    }
+   ]
+  },
+  {
+   "tipo": "paso",
+   "inicio": 20.9,
+   "fin": 21.9,
+   "titulo": "Confiar en Dios",
+   "imagen": "img/438417.jpg",
+   "foco": "25% 50%"
+  },
+  {
+   "tipo": "hablando",
+   "inicio": 21.9,
+   "fin": 23.04,
+   "encuadre": {
+    "escala": 1.2,
+    "x": 40,
+    "y": 100
+   },
+   "subtitulo": {
+    "caja": [
+     590,
+     700,
+     420
+    ]
+   },
+   "tarjetas": [
+    {
+     "imagen": "img/11122.jpg",
+     "caja": [
+      580,
+      130,
+      420,
+      550
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "hablando",
+   "inicio": 23.04,
+   "fin": 24.5,
+   "encuadre": {
+    "escala": 1.2,
+    "x": 0,
+    "y": 100
+   },
+   "subtitulo": {
+    "caja": [
+     60,
+     700,
+     420
+    ]
+   },
+   "tarjetas": [
+    {
+     "imagen": "img/10497.jpg",
+     "caja": [
+      60,
+      130,
+      420,
+      550
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "hablando",
+   "inicio": 24.5,
+   "fin": 25.6,
+   "encuadre": {
+    "escala": 1.2,
+    "x": 60,
+    "y": 100
+   },
+   "subtitulo": {
+    "caja": [
+     590,
+     700,
+     420
+    ]
+   },
+   "tarjetas": [
+    {
+     "imagen": "img/435868.jpg",
+     "caja": [
+      580,
+      130,
+      420,
+      550
+     ],
+     "entra": 24.8
+    }
+   ]
+  },
+  {
+   "tipo": "hablando",
+   "inicio": 25.6,
+   "fin": 27.16,
+   "encuadre": {
+    "escala": 1.2,
+    "x": 0,
+    "y": 100
+   },
+   "subtitulo": {
+    "caja": [
+     60,
+     700,
+     420
+    ]
+   },
+   "tarjetas": [
+    {
+     "imagen": "img/436532.jpg",
+     "caja": [
+      60,
+      130,
+      420,
+      550
+     ]
+    },
+    {
+     "imagen": "img/437397.jpg",
+     "caja": [
+      60,
+      1430,
+      370,
+      420
+     ],
+     "entra": 26.4
+    }
+   ]
+  },
+  {
+   "tipo": "hablando",
+   "inicio": 27.16,
+   "fin": 28.9,
+   "encuadre": {
+    "escala": 1.2,
+    "x": 40,
+    "y": 100
+   },
+   "subtitulo": {
+    "caja": [
+     590,
+     700,
+     420
+    ]
+   },
+   "tarjetas": [
+    {
+     "imagen": "img/10481.jpg",
+     "caja": [
+      580,
+      130,
+      420,
+      550
+     ],
+     "entra": 28.0
+    },
+    {
+     "imagen": "img/438012.jpg",
+     "caja": [
+      620,
+      1450,
+      380,
+      420
+     ],
+     "entra": 28.32
+    }
+   ]
+  },
+  {
+   "tipo": "hablando",
+   "inicio": 28.9,
+   "fin": 30.1,
+   "encuadre": {
+    "escala": 1.2,
+    "x": 140,
+    "y": 100
+   },
+   "subtitulo": {
+    "caja": [
+     590,
+     600,
+     420
+    ]
+   },
+   "tarjetas": [
+    {
+     "imagen": "img/436105.jpg",
+     "caja": [
+      580,
+      110,
+      420,
+      470
+     ],
+     "entra": 29.2
+    }
+   ]
+  },
+  {
+   "tipo": "hablando",
+   "inicio": 30.1,
+   "fin": 31.4,
+   "encuadre": {
+    "escala": 1.2,
+    "x": 0,
+    "y": 100
+   },
+   "subtitulo": {
+    "caja": [
+     60,
+     700,
+     420
+    ]
+   },
+   "tarjetas": [
+    {
+     "imagen": "img/45434.jpg",
+     "caja": [
+      60,
+      130,
+      420,
+      550
+     ]
+    },
+    {
+     "imagen": "img/437986.jpg",
+     "caja": [
+      60,
+      1450,
+      420,
+      360
+     ],
+     "entra": 30.96
+    }
+   ]
+  },
+  {
+   "tipo": "placa",
+   "inicio": 31.4,
+   "fin": 32.66,
+   "subtitulo": {
+    "caja": [
+     180,
+     480,
+     720
+    ]
+   },
+   "tarjetas": [
+    {
+     "imagen": "img/435621.jpg",
+     "pos": "placa-centro",
+     "foco": "80% 50%"
+    }
+   ]
+  },
+  {
+   "tipo": "paso",
+   "inicio": 32.66,
+   "fin": 34.6,
+   "titulo": "Se acaba el a\u00f1o, pero tu historia sigue",
+   "imagen": "img/437853.jpg"
+  }
+ ]
+}

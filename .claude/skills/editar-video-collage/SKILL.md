@@ -15,7 +15,7 @@ Lee `referencias/estilo.md` antes de hacer el plan. `referencias/plan-ejemplo.js
 
 1. **Pide el original.** Tiene que ser la grabación sin subtítulos ni gráficos. Si solo hay una versión ya editada, dilo antes de empezar: lo que está quemado no se puede quitar, solo tapar o recortar.
 2. **Instala:** `bash $S/instalar.sh $P/hf`
-3. **Transcribe:** `python3 $S/transcribir.py $P/video.mp4 $P/palabras.json`. El modelo se equivoca en algunas palabras. Corrige el texto completo en `$P/guion.txt` y repite con `--guion $P/guion.txt`, que conserva los tiempos. Si dudas de una palabra, pregunta.
+3. **Transcribe:** `python3 $S/transcribir.py $P/video.mp4 $P/palabras.json`. El modelo se equivoca en algunas palabras. Corrige el texto completo en `$P/guion.txt` y repite con `--guion $P/guion.txt`, que conserva los tiempos. No copies los subtítulos de una versión anterior sin comprobarlos: pueden traer errores. Si dudas de una palabra, transcribe solo ese trozo; si sigue la duda, dilo al entregar.
 4. **Mira el video** con una hoja de contacto (`ffmpeg -vf fps=2,scale=200:-1,tile=9x4`): dónde está la cara, dónde hay pared libre y si el fondo es claro u oscuro.
 5. **Busca las imágenes** (una por idea, ver abajo) y ábrelas para comprobar que son lo que crees.
 6. **Escribe `plan.json`** y revísalo: `python3 $S/revisar.py $P/plan.json`. Corrige todos los ERROR.
