@@ -1,0 +1,18 @@
+{"video":"v4.mp4","palabras":"palabras.json","escenas":[
+{"tipo":"hablando","inicio":0,"fin":3.82,"encuadre":{"escala":1.4,"x":220},"subtitulo":{"caja":[640,1000,410]},"tarjetas":[{"imagen":"img/436575.jpg","caja":[130,200,560,680]},{"imagen":"img/435809.jpg","caja":[610,1500,420,360],"entra":2.0}]},
+{"tipo":"hablando","inicio":3.82,"fin":4.63,"encuadre":{"escala":1.4,"x":150},"subtitulo":{"caja":[600,760,420]}},
+{"tipo":"hablando","inicio":4.63,"fin":5.52,"encuadre":{"escala":1.4,"x":300},"subtitulo":{"caja":[640,760,400]},"tarjetas":[{"imagen":"img/435991.jpg","caja":[60,150,430,560]}]},
+{"tipo":"mosaico","inicio":5.52,"fin":10.75,"tarjetas":[{"imagen":"img/437881.jpg","pos":"m1"},{"imagen":"img/11145.jpg","pos":"m2","entra":6.96},{"imagen":"img/11417.jpg","pos":"m3","entra":7.55},{"imagen":"img/435882.jpg","pos":"m4","entra":8.3},{"imagen":"img/11050.jpg","pos":"m5","entra":9.85}]},
+{"tipo":"placa","inicio":10.75,"fin":14.86,"tarjetas":[{"imagen":"img/10481.jpg","pos":"placa-izq"},{"imagen":"img/336228.jpg","pos":"placa-der","entra":12.75}]},
+{"tipo":"hablando","inicio":14.86,"fin":15.92,"encuadre":{"escala":1.4,"x":309},"subtitulo":{"caja":[640,760,400]},"tarjetas":[{"imagen":"img/436528.jpg","caja":[60,150,480,560],"entra":15.2}]},
+{"tipo":"hablando","inicio":15.92,"fin":17.44,"encuadre":{"escala":1.4,"x":215},"subtitulo":{"caja":[620,1000,420]},"tarjetas":[{"imagen":"img/436535.jpg","caja":[0,200,1080,600]}]},
+{"tipo":"hablando","inicio":17.44,"fin":19.92,"encuadre":{"escala":1.4,"x":309},"subtitulo":{"caja":[660,860,400]},"tarjetas":[{"imagen":"img/436121.jpg","caja":[0,200,920,600]},{"imagen":"img/438815.jpg","caja":[640,1550,400,330],"entra":18.16}]},
+{"tipo":"hablando","inicio":19.92,"fin":20.45,"encuadre":{"escala":1.4,"x":300},"subtitulo":{"caja":[640,760,400]}},
+{"tipo":"paso","inicio":20.45,"fin":22.0,"titulo":"Confiar en Dios","imagen":"img/438417.jpg","foco":"25% 50%","titulo_entra":20.95},
+{"tipo":"placa","inicio":22.0,"fin":24.62,"subtitulo":{"caja":[180,480,720]},"tarjetas":[{"imagen":"img/11122.jpg","pos":"placa-centro"}]},
+{"tipo":"hablando","inicio":24.62,"fin":25.52,"encuadre":{"escala":1.4,"x":220},"subtitulo":{"caja":[620,1130,420]},"tarjetas":[{"imagen":"img/435868.jpg","caja":[560,300,460,560],"entra":25.0}]},
+{"tipo":"placa","inicio":25.52,"fin":28.98,"tarjetas":[{"imagen":"img/436532.jpg","pos":"placa-izq"},{"imagen":"img/10497.jpg","pos":"placa-der","entra":27.2,"foco":"90% 50%"}]},
+{"tipo":"hablando","inicio":28.98,"fin":31.36,"encuadre":{"escala":1.4,"x":300},"subtitulo":{"caja":[640,920,420]},"tarjetas":[{"imagen":"img/45434.jpg","caja":[0,180,1080,720]},{"imagen":"img/436105.jpg","caja":[640,1560,400,320],"entra":30.45}]},
+{"tipo":"placa","inicio":31.36,"fin":32.6,"subtitulo":{"caja":[180,480,720]},"tarjetas":[{"imagen":"img/436839.jpg","pos":"placa-centro"}]},
+{"tipo":"paso","inicio":32.6,"fin":34.6,"titulo":"Se acaba el año, pero tu historia sigue","imagen":"img/437853.jpg"}
+]}
